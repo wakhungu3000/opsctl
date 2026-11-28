@@ -1,0 +1,5 @@
+@"
+/opsctl
+/opsctl.exe
+/opsctl-linux
+"@ | Set-Content .gitignore
